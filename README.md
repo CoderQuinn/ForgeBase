@@ -154,3 +154,10 @@ The consumer requires that exact revision to be available at the public Git URL.
 The benchmark requires full history containing its exact historical baseline;
 for a shallow clone, fetch history before running. See [CI documentation](docs/CI.md)
 for result provenance, instrumentation and serialized native measurement.
+
+## License
+
+First-party material is licensed under **MPL-2.0**; see [LICENSE](LICENSE).
+See [COPYRIGHT.md](COPYRIGHT.md) for the exact scope, third-party exclusions,
+retained historical grants and copyright notices. No commercial-license or
+store-distribution exception is granted here.
