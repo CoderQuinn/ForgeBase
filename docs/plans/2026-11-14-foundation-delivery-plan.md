@@ -1,6 +1,6 @@
 # ForgeBase foundation implementation plan
 
-> Use superpowers:subagent-driven-development. Begin only after coordinator confirms G0 review complete.
+> Begin only after coordinator confirms G0 review complete. Assign each implementation task to an implementation agent and have its changes reviewed independently.
 
 **Goal:** deliver this bounded foundation increment with reproducible evidence.
 **Architecture:** preserve current production contracts; add verification/tooling and narrowly reproduced fixes.
